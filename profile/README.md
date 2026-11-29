@@ -1,12 +1,14 @@
 # Othor AI · Meet your Head of Intelligence
 
-**A new species of business intelligence**, built on the tradecraft of intelligence agencies and on classical signal analysis. Every night it tests every metric and every breakdown of your business, and every morning it tells you, in plain words, the few things that matter.
+*Othor AI shows business owners what their numbers and team aren't telling them, using intelligence-agency tradecraft and 100 years of signal analysis.*
+
+**A new species of business intelligence**, built on the tradecraft of intelligence agencies and on classical signal analysis. Every night it looks across your numbers and their breakdowns, and every morning it tells you, in plain words, the few things that matter.
 
 <img width="1280" height="640" alt="og-github" src="https://github.com/user-attachments/assets/bd9db16f-6291-4637-8f13-6a758be4085f" />
 
 ## The open core: [othorai/othor-ai](https://github.com/othorai/othor-ai)
 
-Othor AI is a self-hostable analytics engine that runs as a deterministic nightly batch. It reads your databases in place, read-only, tests every number with statistical detectors, forecasts each series, and sends a ranked **Morning Brief** at 6:00 AM, with every figure traceable to its SQL and test.
+Othor AI is a self-hostable analytics engine that runs as a deterministic nightly batch. It reads your databases in place, read-only, looks across your numbers with statistical detectors, forecasts each series, and sends a ranked **Morning Brief** at 6:00 AM, with every figure traceable to its SQL and test.
 
 - **AI drafts, code computes:** no number ever comes from a language model.
 - **Same inputs, same numbers:** any night replays byte for byte.
