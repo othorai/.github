@@ -1,6 +1,6 @@
 # Othor AI · Meet your Head of Intelligence
 
-*Othor AI shows business owners what their numbers and team aren't telling them, using intelligence-agency tradecraft and 100 years of signal analysis.*
+*Othor AI shows business leaders what their numbers and team aren't telling them, using intelligence-agency tradecraft and 100 years of signal analysis.*
 
 **A new species of business intelligence**, built on the tradecraft of intelligence agencies and on classical signal analysis. Every night it looks across your numbers and their breakdowns, and every morning it tells you, in plain words, the few things that matter.
 
